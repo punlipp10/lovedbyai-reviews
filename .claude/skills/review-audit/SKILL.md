@@ -27,6 +27,10 @@ that says the same thing today.
    Trustpilot's score.
 6. Website testimonials have no verifiable star rating. They get a **count, not a
    score**, and stay out of every structured-data rating and the overall score.
+   **They are never removed for being missing from lovedby.ai.** If lovedby.ai
+   shows fewer testimonials, keep the published ones live and quoted; just note
+   it in the ledger. Only add new ones or correct changed wording. (Dean,
+   2026-12-01.)
 7. **The overall score** (hero score and count, `aggregateRating`) is
    a straight mean of every live third-party review — WordPress.org, G2,
    Trustpilot, Google — each counted once at the rating its own author gave it.
